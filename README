@@ -1,0 +1,190 @@
+# 🛒 SmartKart — Java E-Commerce Web Application  
+A complete end-to-end shopping website built using JSP, Servlets, JDBC, and MySQL.
+
+---
+
+## ✨ Features
+
+### 👤 User Features
+- Register & Login  
+- Session-based authentication  
+- Secure login with validation  
+
+### 🛍️ Shopping Features
+- Browse product listings  
+- Product details page  
+- Add items to cart  
+- Update quantity  
+- Remove items  
+- Checkout + order confirmation message  
+
+### 🛠️ Admin / System Features
+- MySQL-based product storage  
+- DAO architecture  
+- MVC structure (Servlet → DAO → Model → JSP)  
+- Dynamic Web Module (3.1)  
+
+---
+
+## 🧰 Tech Stack
+
+**Frontend:**  
+- HTML, CSS, Bootstrap  
+- JSP, JSTL  
+
+**Backend:**  
+- Java Servlets  
+- JDBC  
+- Tomcat 9  
+
+**Database:**  
+- MySQL (with `ecommerce_db` schema)
+
+---
+
+## 📁 Project Structure
+
+Ecommerce/
+├── src/main/java/com/ecommerce
+│ ├── model/ → POJOs (User, Product, Cart, CartItem)
+│ ├── dao/ → Database Access Objects
+│ └── servlet/ → Login, Register, Cart, Logout Servlets
+│
+├── WebContent/
+│ ├── index.jsp
+│ ├── products.jsp
+│ ├── product.jsp
+│ ├── login.jsp
+│ ├── register.jsp
+│ ├── cart.jsp
+│ ├── welcome.jsp
+│ └── WEB-INF/
+│ ├── web.xml
+│ └── lib/ (MySQL Connector JAR)
+│
+└── README.md
+
+
+---
+
+## 🛠️ How to Run Locally
+
+### 1️⃣ Install Requirements
+- JDK 11 or 17  
+- Apache Tomcat 9  
+- MySQL Server  
+- Eclipse IDE + Web Tools Platform  
+
+---
+
+## 🗄️ Database Setup
+
+```sql
+CREATE DATABASE ecommerce_db;
+USE ecommerce_db;
+
+CREATE TABLE users (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(100),
+  email VARCHAR(100) UNIQUE,
+  password VARCHAR(100)
+);
+
+CREATE TABLE products (
+  id INT PRIMARY KEY AUTO_INCREMENT,
+  name VARCHAR(100),
+  price DOUBLE,
+  description TEXT,
+  image_url VARCHAR(255)
+);
+
+
+🔌 DB Connection Setup
+
+Edit this file:
+
+src/main/java/com/ecommerce/connection/DBConnection.java
+
+
+Update credentials:
+
+String url = "jdbc:mysql://localhost:3306/ecommerce_db";
+String username = "root";
+String password = "your_mysql_password";
+
+▶️ Running the Project
+
+Import project into Eclipse
+
+Right-click project → Properties → Project Facets
+
+Enable:
+
+Dynamic Web Module 3.1
+
+Java 11
+
+Right-click Tomcat → Add/Remove → Add Ecommerce
+
+Start the server
+
+Open in browser:
+
+http://localhost:8080/Ecommerce/
+
+
+🚀 Build & Deployment
+
+To deploy manually:
+
+Export as WAR File
+
+Move to:
+
+TOMCAT_HOME/webapps/
+
+
+Tomcat will auto-deploy.
+
+📘 Future Enhancements
+
+Admin panel
+
+Product categories
+
+Wishlist
+
+Payment gateway integration
+
+Order history
+
+REST API
+
+JWT authentication
+
+👩‍💻 Author
+
+Kalivarapu Namratha
+GitHub: https://github.com/nmk2275
+
+LinkedIn: https://linkedin.com/in/namrathakalivarapu
+
+📄 License
+
+MIT License
+
+
+---
+
+# 🧨 VERY IMPORTANT  
+The thing you pasted earlier was **RTF** → useless for GitHub.
+
+Use the markdown above.  
+If you want, I can also:
+
+✅ Generate a logo  
+✅ Create a banner  
+✅ Create badges (Java | JSP | Tomcat | MySQL)  
+✅ Make a beautiful README with colors & shields  
+
+Just say the word 😎
